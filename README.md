@@ -125,7 +125,7 @@ companheiro:  um dragãozinho de tinta chamado Mo (墨)
 
 ## `🏮 TOCANDO NO PAVILHÃO`
 
-[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&cover_image=true&theme=noctis-minimus&show_offline=false&background_color=000000&interchange=false&bar_color=c41e3a&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff0000)](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&redirect=true)
 
 </div>
 
