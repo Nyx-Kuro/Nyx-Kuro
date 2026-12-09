@@ -1,20 +1,20 @@
-<!-- 忍 ═══════════════════ NYX-KURO ═══════════════════ 忍 -->
+<!-- 龍 ═══════════════════ NYX-KURO · 黑影 ═══════════════════ 龍 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,60:0b0612,100:3b1a6b&height=280&section=header&text=忍%20NYX-KURO%20忍&fontSize=72&fontColor=e8e0ff&fontAlignY=40&animation=twinkling&desc=a%20sombra%20que%20você%20não%20viu%20passar&descSize=17&descAlignY=62&descColor=9B6FFF&stroke=9B6FFF&strokeWidth=1" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,55:1a0505,100:8b0000&height=290&section=header&text=黑影%20·%20NYX-KURO&fontSize=66&fontColor=f5d98b&fontAlignY=40&animation=twinkling&desc=o%20assassino%20sem%20rosto%20da%20seita%20do%20dragão%20negro&descSize=16&descAlignY=63&descColor=c41e3a&stroke=d4af37&strokeWidth=1" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=26&duration=2800&pause=900&color=9B6FFF&center=true&vCenter=true&width=700&lines=psst...+você+não+deveria+estar+aqui+%F0%9F%91%80;*some+numa+nuvem+de+fumaça*;o+escuro+é+meu+dojo+%F0%9F%8C%91;sem+barulho.+sem+rastro.+s%C3%B3+vibe.;%E5%BD%B1+%E2%80%94+kage+%E2%80%94+sombra" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=22&duration=3200&pause=1000&color=D4AF37&center=true&vCenter=true&width=760&lines=%E9%BE%8D+o+dragão+dorme+sob+a+lua+vermelha+%E9%BE%8D;a+lâmina+não+faz+barulho.+o+vento+sim.;dez+mil+anos+de+escuridão+num+só+golpe;você+entrou+no+território+da+seita.;%E9%BB%91%E5%BD%B1+%E2%80%94+sombra+negra" alt="typing" />
 </div>
 
 <br/>
 
 <div align="center">
 
-![clã](https://img.shields.io/badge/clã-sombra_roxa-9B6FFF?style=for-the-badge&labelColor=000000)
-![rank](https://img.shields.io/badge/rank-jōnin_das_3AM-4a2a8a?style=for-the-badge&labelColor=000000)
-![vila](https://img.shields.io/badge/vila-brasília_🌙-1a1525?style=for-the-badge&labelColor=000000)
+![seita](https://img.shields.io/badge/seita-dragão_negro_黑龍-8b0000?style=for-the-badge&labelColor=000000)
+![reino](https://img.shields.io/badge/reino-alma_nascente_魂-d4af37?style=for-the-badge&labelColor=000000)
+![origem](https://img.shields.io/badge/origem-terras_do_sul_🌙-1a0505?style=for-the-badge&labelColor=000000)
 
 </div>
 
@@ -23,16 +23,25 @@
 <div align="center">
 
 ```
-                    ⠀⠀⠀⠀⠀⠀⣀⣤⣶⣶⣶⣶⣤⣀
-           ✦       ⠀⠀⠀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦        .
-                   ⠀⠀⣼⣿⣿⡿⠛⠉⠉⠛⢿⣿⣿⣿⣧     ☾
-       .           ⠀⢸⣿⣿⡏  ◣  ◢  ⢹⣿⣿⣿⡇
-                   ⠀⠀⢿⣿⣿⣄⡀⠀⠀⢀⣠⣿⣿⣿⡿   ✦
-              ✦    ⠀⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⠟⠁
-                        ⠉⠛⠿⠿⠛⠉        .
+                         )\         O_._._._A_._._._O         /(
+                          \`--.___,'=================`.___,--'/
+                           \`--._.__                 __._,--'/
+                             \  ,. l`~~~~~~~~~~~~~~~'l ,.  /
+                 __            \||(_)!_!_!_.-._!_!_!(_)||/            __
+                 \\`-.__        ||_|____!!_|;|_!!____|_||        __,-'//
+                  \\    `==---='-----------'='-----------`=---=='    //
+                  | `--.                                         ,--' |
+                   \  ,.`~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~',.  /
+                     \||  ____,-------._,-------._,-------.____  ||/
+                      ||\|___!`======="!`======="!`======="!___|/||
+                      || |---||--------||-| | |-!!--------||---| ||
+            __O_____O_ll_lO_____O_____O|| |'|'| ||O_____O_____Ol_ll_O_____O__
+            o H o o o H o o o o o o o o o o o o o o o o o o o H o o o H o
+           ___H_______H_______________________________________H_______H___
+                            「 黑 龍 宗 · seita do dragão negro 」
 ```
 
-*"se você me viu, é porque eu deixei."*
+*"quem vê a sombra, já foi cortado."*
 
 </div>
 
@@ -44,50 +53,69 @@
 <tr>
 <td width="55%" valign="top">
 
-### `🥷 ficha do ninja`
+### `📜 registro da seita`
 
 ```yaml
-nome:        Nyx-Kuro
-apelido:     "o cara que ninguém escuta chegar"
-habitat:     o escuro (óbvio)
-horário:     acordado quando a lua tá alta
-arma:        shuriken + fone de ouvido
-jutsu:       sumir do grupo sem avisar
-fraqueza:    luz do sol / modo claro / segunda-feira
-pet:         um corvo imaginário chamado Bug
+nome:         Nyx-Kuro
+título:       "黑影 — a sombra negra"
+seita:        Dragão Negro (discípulo exilado 👀)
+reino:        Alma Nascente — 3ª camada
+arma:         dao de jade negro + fone de ouvido
+técnica:      sumir entre uma piscada e outra
+inimigos:     seitas justas, o sol, segunda-feira
+companheiro:  um dragãozinho de tinta chamado Mo (墨)
 ```
 
 </td>
 <td width="45%" valign="top" align="center">
 
-### `⚡ status atual`
+### `☯ estado do cultivo`
 
-![HP](https://img.shields.io/badge/HP-████████░░-c9b8ff?style=flat-square&labelColor=000000)
-![chakra](https://img.shields.io/badge/chakra-██████████-9B6FFF?style=flat-square&labelColor=000000)
-![sono](https://img.shields.io/badge/sono-█░░░░░░░░░-4a2a8a?style=flat-square&labelColor=000000)
-![furtividade](https://img.shields.io/badge/furtividade-∞-000000?style=flat-square&labelColor=9B6FFF)
+![qi](https://img.shields.io/badge/qi-██████████_MAX-d4af37?style=flat-square&labelColor=000000)
+![vida](https://img.shields.io/badge/vida-████████░░-c41e3a?style=flat-square&labelColor=000000)
+![sono](https://img.shields.io/badge/sono-█░░░░░░░░░-5a1010?style=flat-square&labelColor=000000)
+![aura](https://img.shields.io/badge/aura_assassina-∞-000000?style=flat-square&labelColor=8b0000)
 
 <br/>
 
-`[ modo sombra: ATIVADO ]`
+`[ veias do dragão: DESPERTAS ]`
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ JUTSUS ═══════════════════ -->
+<!-- ═══════════════════ REINOS ═══════════════════ -->
 
 <div align="center">
 
-## `🌀 PERGAMINHO DE JUTSUS`
+## `🐉 CAMINHO DO CULTIVO`
 
-| selo | jutsu | efeito |
+*a escada até o céu tem nove degraus. eu tô subindo de madrugada.*
+
+| | reino | situação |
 |:---:|:---|:---|
-| 🌑 | **Kage no Jutsu** | vira sombra e some da call |
-| 💨 | **Kemuri Dash** | sai do rolê numa nuvem de fumaça |
-| 🌙 | **Tsuki Mode** | +200% de energia depois da meia-noite |
-| 🗡️ | **Shuriken de Meme** | acerta o grupo com precisão de 100% |
-| 🐦‍⬛ | **Invocação: Corvo** | manda o Bug entregar o recado |
+| ✅ | **Refinamento do Corpo** 煉體 | aguentou 3 noites sem dormir |
+| ✅ | **Fundação** 築基 | aprendeu a andar sem fazer barulho |
+| ✅ | **Núcleo Dourado** 金丹 | o qi começou a brilhar no escuro |
+| 🔥 | **Alma Nascente** 元嬰 | ← *você está aqui* |
+| 🔒 | **Transformação Divina** 化神 | dizem que dá pra virar dragão |
+| 🔒 | **???** | ninguém voltou pra contar |
+
+</div>
+
+<!-- ═══════════════════ TÉCNICAS ═══════════════════ -->
+
+<div align="center">
+
+## `⚔️ MANUAL DE TÉCNICAS PROIBIDAS`
+
+| | técnica | efeito |
+|:---:|:---|:---|
+| 🌑 | **Passo da Sombra Sem Forma** | some antes de você terminar de piscar |
+| 🐉 | **Rugido do Dragão Negro** | o chão treme, o grupo fica em silêncio |
+| 🌙 | **Lâmina da Lua Rubra** | um golpe. só um. não precisa de outro. |
+| 🍃 | **Folha ao Vento** | sai do rolê e ninguém percebe |
+| 🖌️ | **Selo de Tinta** | o Mo desenha um dragão e ele ganha vida |
 
 </div>
 
@@ -95,9 +123,9 @@ pet:         um corvo imaginário chamado Bug
 
 <div align="center">
 
-## `🎧 TOCANDO NO ESCONDERIJO`
+## `🏮 TOCANDO NO PAVILHÃO`
 
-[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&cover_image=true&theme=noctis-minimus&show_offline=false&background_color=000000&interchange=false&bar_color=9B6FFF&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&redirect=true)
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&cover_image=true&theme=noctis-minimus&show_offline=false&background_color=000000&interchange=false&bar_color=c41e3a&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31xc2qcvepaafegttkcdxhp4v33q&redirect=true)
 
 </div>
 
@@ -105,11 +133,11 @@ pet:         um corvo imaginário chamado Bug
 
 <div align="center">
 
-## `🏯 A CIDADE QUE EU PATRULHO À NOITE`
+## `🏯 O TERRITÓRIO DA SEITA`
 
-*cada prédio é um dia de missão*
+*cada torre foi erguida numa noite de treino*
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="cidade noturna de contribuições" width="100%" />
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="território da seita" width="100%" />
 
 </div>
 
@@ -117,50 +145,51 @@ pet:         um corvo imaginário chamado Bug
 
 <div align="center">
 
-## `📜 PERGAMINHOS SELADOS`
+## `🔴 PERGAMINHOS SELADOS`
 
-*não abra. sério.*
+*selados com sangue de dragão. abra por sua conta.*
 
 </div>
 
 <details>
-<summary><b>🔒 selo I — regras do clã</b></summary>
+<summary><b>封 selo I — os mandamentos da seita</b></summary>
 <br/>
 
-> **1.** ninja não dá spoiler.
-> **2.** se te chamarem de dia, finja que é uma sombra.
-> **3.** modo claro é jutsu proibido.
-> **4.** sumir do grupo é estratégia, não grosseria.
-> **5.** sempre deixe um ⭐ por onde passar.
+> **一.** nunca mostre o rosto. nunca mostre o próximo movimento.
+> **二.** quem fala muito tem o cultivo raso.
+> **三.** a luz do dia é a técnica proibida suprema.
+> **四.** respeite o mestre. desconfie do mestre.
+> **五.** deixe uma ⭐ por onde passar — é o selo de honra.
 
 </details>
 
 <details>
-<summary><b>🔒 selo II — diário de missão</b></summary>
+<summary><b>封 selo II — diário de um assassino entediado</b></summary>
 <br/>
 
 ```
-02:14  saí em missão.
-02:31  vi um gato. o gato me viu. respeito mútuo.
-03:07  me escondi atrás de um poste. funcionou.
-04:40  esqueci qual era a missão.
-05:58  sol nascendo. recuando pro esconderijo. 🏃‍♂️💨
+子時 (23h)  meditei sob a lua vermelha. senti o qi subindo.
+丑時 (01h)  o Mo comeu a tinta do pergaminho. de novo.
+寅時 (03h)  quase atingi o próximo reino. fui buscar comida.
+卯時 (05h)  um velho no telhado disse "jovem, você tem talento".
+            pode ser sério, pode ser golpe. sumi.
+辰時 (07h)  sol nascendo. retirada estratégica. 🏃💨
 ```
 
 </details>
 
 <details>
-<summary><b>🔒 selo III — ???</b></summary>
+<summary><b>封 selo III — ???</b></summary>
 <br/>
 <div align="center">
 
 ```
-     você abriu todos os selos.
-     ou é ninja também... ou é muito curioso.
+          você quebrou os três selos.
 
-            ✦  bem-vindo ao clã.  ✦
-         *joga uma shuriken de boas-vindas*
-                      ✴
+     o dragão abriu um olho e olhou pra você.
+            ele... aprovou.
+
+       🐉  bem-vindo à seita, discípulo.  🐉
 ```
 
 </div>
@@ -173,17 +202,17 @@ pet:         um corvo imaginário chamado Bug
 <div align="center">
 
 ```
-  ╔═══════════════════════════════════════════╗
-  ║   "a noite não esconde nada.              ║
-  ║    ela só mostra quem sabe enxergar."     ║
-  ║                          — Nyx-Kuro 忍   ║
-  ╚═══════════════════════════════════════════╝
+  ╔═══════════════════════════════════════════════╗
+  ║   "o dragão não pede licença ao céu.          ║
+  ║    a sombra não pede licença à luz."          ║
+  ║                         — 黑影 · Nyx-Kuro      ║
+  ╚═══════════════════════════════════════════════╝
 ```
 
-<img src="https://komarev.com/ghpvc/?username=Nyx-Kuro&color=9B6FFF&style=for-the-badge&label=🥷+SOMBRAS+QUE+PASSARAM+AQUI&labelColor=000000" />
+<img src="https://komarev.com/ghpvc/?username=Nyx-Kuro&color=8b0000&style=for-the-badge&label=🐉+ALMAS+QUE+CRUZARAM+O+PORTÃO&labelColor=000000" />
 
-<sub>*poof* 💨 — ele já foi.</sub>
+<sub>*o vento sopra* 🍃 — ele já não está mais aqui.</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:3b1a6b,40:0b0612,100:000000&height=140&section=footer&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:8b0000,45:1a0505,100:000000&height=140&section=footer&animation=twinkling" width="100%" />
